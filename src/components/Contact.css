@@ -1,0 +1,49 @@
+.contact {
+  padding: 8rem 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.contact-card {
+  width: 100%;
+  max-width: 700px;
+  padding: 4rem 3rem;
+  text-align: center;
+  border-radius: 2rem;
+  border: 1px solid var(--accent-cyan);
+  box-shadow: 0 0 50px var(--glow-cyan);
+  background: radial-gradient(circle at center, rgba(14, 165, 233, 0.05) 0%, rgba(30, 41, 59, 0.4) 100%);
+}
+
+.contact-desc {
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  margin-bottom: 2rem;
+  max-width: 500px;
+  margin-inline: auto;
+}
+
+.contact-info {
+  margin-bottom: 3rem;
+  color: var(--text-primary);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.contact-info strong {
+  color: var(--accent-cyan-light);
+}
+
+.contact-btn {
+  font-size: 1.2rem;
+  padding: 1rem 3rem;
+  border-radius: 9999px; /* Pill shaped */
+}
+
+@media (max-width: 768px) {
+  .contact-card {
+    padding: 3rem 2rem;
+  }
+}
